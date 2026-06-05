@@ -1,0 +1,99 @@
+<mxfile host="Electron">
+  <diagram name="index (デスクトップVer)" id="PcY15Wof5zJwo9ufp0x-">
+    <mxGraphModel dx="1427" dy="1658" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="tIUDfhWXX8oq_4JMvrpw-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontSize=25;" value="Header" vertex="1">
+          <mxGeometry height="130" width="760" x="220" y="-20" as="geometry" />
+        </mxCell>
+        <mxCell id="xodq5F5K_6M-tSJOHAGw-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=24;fontFamily=BIZ UDPゴシック;" value="Title" vertex="1">
+          <mxGeometry height="60" width="190" x="240" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="xodq5F5K_6M-tSJOHAGw-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=22;fontFamily=BIZ UDPゴシック;" value="intro" vertex="1">
+          <mxGeometry height="190" width="560" x="305" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="xodq5F5K_6M-tSJOHAGw-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=22;verticalAlign=top;fontFamily=BIZ UDPゴシック;" value="プロフィール" vertex="1">
+          <mxGeometry height="480" width="560" x="305" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="xodq5F5K_6M-tSJOHAGw-11" parent="1" style="shape=table;startSize=0;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="200" width="470" x="350" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="xodq5F5K_6M-tSJOHAGw-12" parent="xodq5F5K_6M-tSJOHAGw-11" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="40" width="470" as="geometry" />
+        </mxCell>
+        <mxCell id="xodq5F5K_6M-tSJOHAGw-13" parent="xodq5F5K_6M-tSJOHAGw-12" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontFamily=BIZ UDPゴシック;autosizeText=1;fontSize=27;" value="氏名" vertex="1">
+          <mxGeometry height="40" width="205" as="geometry">
+            <mxRectangle height="40" width="205" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xodq5F5K_6M-tSJOHAGw-14" parent="xodq5F5K_6M-tSJOHAGw-12" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontFamily=BIZ UDPゴシック;autosizeText=1;" value="" vertex="1">
+          <mxGeometry height="40" width="265" x="205" as="geometry">
+            <mxRectangle height="40" width="265" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xodq5F5K_6M-tSJOHAGw-15" parent="xodq5F5K_6M-tSJOHAGw-11" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="40" width="470" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="xodq5F5K_6M-tSJOHAGw-16" parent="xodq5F5K_6M-tSJOHAGw-15" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontFamily=BIZ UDPゴシック;autosizeText=1;fontSize=27;" value="出身学校" vertex="1">
+          <mxGeometry height="40" width="205" as="geometry">
+            <mxRectangle height="40" width="205" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xodq5F5K_6M-tSJOHAGw-17" parent="xodq5F5K_6M-tSJOHAGw-15" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontFamily=BIZ UDPゴシック;autosizeText=1;" value="" vertex="1">
+          <mxGeometry height="40" width="265" x="205" as="geometry">
+            <mxRectangle height="40" width="265" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xodq5F5K_6M-tSJOHAGw-18" parent="xodq5F5K_6M-tSJOHAGw-11" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="40" width="470" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="xodq5F5K_6M-tSJOHAGw-19" parent="xodq5F5K_6M-tSJOHAGw-18" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontFamily=BIZ UDPゴシック;autosizeText=1;fontSize=27;" value="取得資格" vertex="1">
+          <mxGeometry height="40" width="205" as="geometry">
+            <mxRectangle height="40" width="205" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xodq5F5K_6M-tSJOHAGw-20" parent="xodq5F5K_6M-tSJOHAGw-18" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontFamily=BIZ UDPゴシック;autosizeText=1;" value="" vertex="1">
+          <mxGeometry height="40" width="265" x="205" as="geometry">
+            <mxRectangle height="40" width="265" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xodq5F5K_6M-tSJOHAGw-21" parent="xodq5F5K_6M-tSJOHAGw-11" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="40" width="470" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="xodq5F5K_6M-tSJOHAGw-22" parent="xodq5F5K_6M-tSJOHAGw-21" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontFamily=BIZ UDPゴシック;autosizeText=1;fontSize=27;" value="目標" vertex="1">
+          <mxGeometry height="40" width="205" as="geometry">
+            <mxRectangle height="40" width="205" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xodq5F5K_6M-tSJOHAGw-23" parent="xodq5F5K_6M-tSJOHAGw-21" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontFamily=BIZ UDPゴシック;autosizeText=1;" value="" vertex="1">
+          <mxGeometry height="40" width="265" x="205" as="geometry">
+            <mxRectangle height="40" width="265" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xodq5F5K_6M-tSJOHAGw-24" parent="xodq5F5K_6M-tSJOHAGw-11" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="40" width="470" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="xodq5F5K_6M-tSJOHAGw-25" parent="xodq5F5K_6M-tSJOHAGw-24" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontFamily=BIZ UDPゴシック;autosizeText=1;" value="" vertex="1">
+          <mxGeometry height="40" width="205" as="geometry">
+            <mxRectangle height="40" width="205" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xodq5F5K_6M-tSJOHAGw-26" parent="xodq5F5K_6M-tSJOHAGw-24" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontFamily=BIZ UDPゴシック;autosizeText=1;" value="" vertex="1">
+          <mxGeometry height="40" width="265" x="205" as="geometry">
+            <mxRectangle height="40" width="265" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xodq5F5K_6M-tSJOHAGw-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=24;fontFamily=BIZ UDPゴシック;" value="Home" vertex="1">
+          <mxGeometry height="60" width="120" x="550" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="xodq5F5K_6M-tSJOHAGw-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=24;fontFamily=BIZ UDPゴシック;" value="Contact" vertex="1">
+          <mxGeometry height="60" width="120" x="680" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="xodq5F5K_6M-tSJOHAGw-29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=24;fontFamily=BIZ UDPゴシック;" value="Projects" vertex="1">
+          <mxGeometry height="60" width="120" x="810" y="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
