@@ -1,0 +1,10 @@
+flask
+flask_sqlalchemy
+flask_migrate
+flask_wtf
+flask_login
+gunicorn
+psutil
+zabbix-api
+cryptography
+python-dotenv
