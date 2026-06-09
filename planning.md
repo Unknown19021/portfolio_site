@@ -3,15 +3,26 @@
 
 # フレームワーク
 FlaskかDjangoを使用する予定。
-どちらもPythonで書かれているため、学習コストが低い。Flaskは軽量でシンプルなフレームワークで動作も軽い。
-今回はある程度小規模なサイトなので、Flaskが適しているかも？
+どちらもPythonで書かれているため、学習コストが低い。
+セキュリティとか管理面でいえばDjangoがいいらしいのでそちらにしようと検討中。
+フォームにPHPを利用して受け取りを担当することもできる。PHPの勉強にはある程度なるかも？
+
+# ハードの検討
+基本的にはVPSを立てて運用したい。
+でもAWSとかGCPも気になる。
 
 # ソフトウェア / ミドルウェア
+基本はLAMP (Linux + Nginx + MySQL + PHP(Python))で構築予定。
 - OS: UbuntuまたはAlma Linux / Rocky Linux
-- フレームワーク: Flask or Django
-- Web: Nginx + Gunicorn
-- DB: MySQL(MariaDB) または PostgreSQL
+- フレームワーク: Python (Django) + PHP
+- Web: Nginx + Gunicorn + PHP-FPM
+- DB: MySQL(MariaDB) または PostgreSQL(ポスグレは慣れてないからMySQLの方がいいかも？)
 - 死活監視: Zabbix (別途サーバーが必要？)
+
+# セキュリティ対策
+CloudflareのDDoS対策を検討。無料版で機能は足りる？
+Let's EncryptでSSL証明書を取得してHTTPS化する予定。
+(もう少し予算があればドメイン認証な証明書もいいけど...今回は無料で十分。)
 
 # ページ構成
 ページ構成は以下の予定。
