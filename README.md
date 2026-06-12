@@ -18,7 +18,6 @@
 | OS | Windows 10以上、macOS 10.15以上、Linux(Ubuntuを推奨しますが、ほかのディストリビューションでも構いません。) |
 | DB | MariaDB / MySQLまたはSQLite |
 | Python | 3.9以上 |
-|ライブラリ| Flask、Flask-SQLAlchemy、Flask-Migrate |
-
+|ライブラリ| Django / django-allauth |
 
 ※ このリポジトリを利用したポートフォリオサイトを使用する際は、必ずクレジットの表記をお願いいたします。また、商用利用をする際は、事前にご連絡いただけると幸いです。

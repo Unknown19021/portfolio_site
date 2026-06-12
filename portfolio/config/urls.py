@@ -15,8 +15,12 @@ Including another URLconf
     2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
 """
 from django.contrib import admin
-from django.urls import path
+from django.urls import include, path
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('', include('portfolio.urls')), #index用
+    path('accounts/', include('allauth.urls')),  # django-allauthのURLを追加
+    path('contact/', include('contact.urls')),  # contactアプリのURLを追加
+    path('projects/', include('projects.urls')),  # projectsアプリのURLを追加   
 ]
