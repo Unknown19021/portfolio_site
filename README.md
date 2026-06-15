@@ -20,4 +20,11 @@
 | Python | 3.9以上 |
 |ライブラリ| Django / django-allauth |
 
-※ このリポジトリを利用したポートフォリオサイトを使用する際は、必ずクレジットの表記をお願いいたします。また、商用利用をする際は、事前にご連絡いただけると幸いです。
+# ライセンスについてのお願い
+このリポジトリはMITライセンスの元公開されています。もしこのプロジェクトを使用する場合は、ライセンス条項の遵守をお願い致します。<br>
+本リポジトリを利用した収益化は認めますが、クレジットに私の名前を明記していただけると幸いです。<br>
+(連絡なしでもOKですが、できればお問い合わせいただけるとありがたいです。)<br>
+
+This repository is licensed under the MIT License.
+<br>If you use this project, please comply with the license terms. Monetization of this repository is allowed, but I would appreciate it if you could credit me by mentioning my name. 
+<br>(No contact is necessary, but I would appreciate it if you could reach out to me.)
