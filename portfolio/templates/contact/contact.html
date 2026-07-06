@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Finlandica+Text:ital,wght@0,100..900;1,100..900&family=LINE+Seed+JP:wght@100;400;700;800&family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=IBM+Plex+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../../static/css/style.css">
+    <link rel="stylesheet" href="../../static/css/form.css">
+</head>
+
+<body>
+    <header>
+        {% }
+    </header>
+    <form method="post" action="./formvalidation.php">
+        <div class="contact-form">
+            <div class="form-row">
+                <label for="name">お名前</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-row">
+                <label for="job">職業</label>
+                <select id="job" name="job" required>
+                    <option value="" disabled selected>職業を選択してください</option>
+                    <option value="student">学生</option>
+                    <option value="engineer">エンジニア</option>
+                    <option value="office_worker">会社員</option>
+                    <option value="freelancer">フリーランス</option>
+                    <option value="other">その他</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <label for="company">お勤め先 (個人の方は入力任意)</label>
+                <input type="text" id="company" name="company">
+            </div>
+
+            <div class="form-row">
+                <label for="email">メールアドレス</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-row">
+                <label for="subject">件名</label>
+                <input type="text" id="subject" name="subject" required>
+            </div>
+
+            <div class="form-row">
+                <label for="message">内容</label>
+                <textarea id="message" name="message" required></textarea>
+            </div>
+
+            <button type="submit">送信する</button>
+        </div>
+    </form>
+</body>
+
+</html>

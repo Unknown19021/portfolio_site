@@ -1,0 +1,52 @@
+@charset "UTF-8";
+
+.contact-form {
+    width: min(720px, 92vw);
+    margin: 40px auto 0;
+    display: grid;
+    gap: 20px;
+    text-align: left;
+}
+
+.form-row {
+    display: grid;
+    gap: 8px;
+}
+
+.form-row label {
+    font-weight: 700;
+}
+
+.form-row input,
+.form-row select,
+.form-row textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1px solid #b7d0d3;
+    border-radius: 10px;
+    font: inherit;
+    background: #fff;
+    color: #37676f;
+}
+
+.form-row textarea {
+    min-height: 160px;
+    resize: vertical;
+}
+
+.contact-form button {
+    justify-self: start;
+    padding: 12px 24px;
+    border: 0;
+    border-radius: 999px;
+    background: #37676f;
+    color: #fff;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: #2d555b;
+}

@@ -1,0 +1,26 @@
+name: GitHub Actions First Step
+# Github Actionsのワークフローの定義ファイル。今回はシンプルにPython上からHello World。
+
+on: [push]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout Repository
+      uses: actions/checkout@v3
+
+    - name: Setup Python
+      uses: actions/setup-python@v6
+      with:
+        python-version: '3.13'
+
+    - name: Install dependencies
+      run: |
+        pwd && ls -la
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+
+    - name: Run Python command
+      run: python -c "print('Hello, World!')"

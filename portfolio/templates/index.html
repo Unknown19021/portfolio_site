@@ -10,19 +10,14 @@
     <link
         href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Finlandica+Text:ital,wght@0,100..900;1,100..900&family=LINE+Seed+JP:wght@100;400;700;800&family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=IBM+Plex+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="static/css/style.css">
+    <link rel="stylesheet" href="../../static/css/style.css">
 </head>
 
 <body>
+    {%extends 'base.html' %}
     <header>
-        <h1 class="page-title"></h1>
-        <nav>
-            <ul class="main-nav">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
+        {% block header %}
+        {%endblock%}
     </header>
     <div class="intro">
         <h2>インターネットをよりセキュアに、もっと便利に使い続けられるように。</h2>
@@ -43,7 +38,7 @@
             </tr>
             <tr>
                 <td>取得資格</td>
-                <td>Python3 エンジニア認定基礎試験</td>
+                <td>Python3 エンジニア認定基礎試験<br>基本情報技術者試験 (7月下旬に確定)</td>
             </tr>
             <tr>
                 <td>目標資格</td>
@@ -54,6 +49,12 @@
                 <td>簡単なネットワーク、およびデータベースの構築</td>
             </tr>
         </table>
+
+
+        <footer>
+            {% block footer %}
+            {%endblock%}
+        </footer>
     </div>
 </body>
 

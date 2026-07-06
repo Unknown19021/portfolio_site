@@ -1,7 +1,9 @@
 django
 django-allauth[mfa]
+django-two-factor-auth
 django-extensions
 mysql-connector-python
 gunicorn
 psutil
 python-dotenv
+unittest2
