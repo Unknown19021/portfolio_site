@@ -8,52 +8,97 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="4966bfaf-d73d-4d24-a382-be9567b85e37" name="変更" comment="">
-      <change afterPath="$PROJECT_DIR$/.github/workflows/SecretChecker.yml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/portfolio_site.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/portfolio/apps/contact/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/portfolio/apps/contact/admin.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/portfolio/apps/contact/apps.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/portfolio/apps/contact/migrations/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/portfolio/apps/contact/models.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/portfolio/apps/contact/tests.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/portfolio/apps/contact/views.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/portfolio/apps/index/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/portfolio/apps/index/admin.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/portfolio/apps/index/apps.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/portfolio/apps/index/migrations/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/portfolio/apps/index/models.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/portfolio/apps/index/tests.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/portfolio/apps/index/views.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/portfolio/apps/projects/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/portfolio/apps/projects/admin.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/portfolio/apps/projects/apps.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/portfolio/apps/projects/migrations/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/portfolio/apps/projects/models.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/portfolio/apps/projects/tests.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/portfolio/apps/projects/views.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/portfolio/static/css/form.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/portfolio/templates/contact/contact.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/portfolio/templates/contact/formvalidation.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.github/workflows/main.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.github/workflows/FirstActions.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LICENSE" beforeDir="false" afterPath="$PROJECT_DIR$/docs/LICENSE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/apps/views.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/nginx.conf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/contact.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/projects.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/portfolio_site.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/portfolio_site.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README_en.md" beforeDir="false" afterPath="$PROJECT_DIR$/docs/README_en.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/planning.md" beforeDir="false" afterPath="$PROJECT_DIR$/docs/planning.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/planning_with_gemini.md" beforeDir="false" afterPath="$PROJECT_DIR$/docs/planning_with_gemini.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/portfolio/config/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/portfolio/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/portfolio/config/asgi.py" beforeDir="false" afterPath="$PROJECT_DIR$/portfolio/asgi.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/portfolio/config/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/portfolio/settings.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/portfolio/config/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/portfolio/urls.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/portfolio/config/wsgi.py" beforeDir="false" afterPath="$PROJECT_DIR$/portfolio/wsgi.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/portfolio/manage.py" beforeDir="false" afterPath="$PROJECT_DIR$/manage.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/portfolio/static/css/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/portfolio/static/css/style.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/portfolio/templates/contact.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/portfolio/templates/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/portfolio/templates/index/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/planning.md" beforeDir="false" afterPath="$PROJECT_DIR$/docs/planning.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/planning_with_gemini.md" beforeDir="false" afterPath="$PROJECT_DIR$/docs/planning_with_gemini.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/manage.py" beforeDir="false" afterPath="$PROJECT_DIR$/manage.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/apps/contact/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/contact/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/apps/contact/admin.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/contact/admin.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/apps/contact/apps.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/contact/apps.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/apps/contact/migrations/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/contact/migrations/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/apps/contact/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/contact/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/apps/contact/tests.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/contact/tests.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/apps/contact/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/contact/views.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/apps/index/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/index/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/apps/index/admin.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/index/admin.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/apps/index/apps.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/index/apps.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/apps/index/migrations/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/index/migrations/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/apps/index/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/index/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/apps/index/tests.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/index/tests.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/apps/index/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/index/views.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/apps/projects/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/projects/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/apps/projects/admin.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/projects/admin.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/apps/projects/apps.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/projects/apps.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/apps/projects/migrations/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/projects/migrations/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/apps/projects/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/projects/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/apps/projects/tests.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/projects/tests.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/apps/projects/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/projects/views.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/asgi.py" beforeDir="false" afterPath="$PROJECT_DIR$/asgi.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/config/settings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap-grid.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap-grid.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap-grid.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap-grid.min.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap-grid.rtl.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap-grid.rtl.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap-grid.rtl.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap-grid.rtl.min.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap-reboot.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap-reboot.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap-reboot.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap-reboot.min.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap-reboot.rtl.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap-reboot.rtl.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap-reboot.rtl.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap-reboot.rtl.min.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap-utilities.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap-utilities.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap-utilities.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap-utilities.min.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap-utilities.rtl.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap-utilities.rtl.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap-utilities.rtl.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap-utilities.rtl.min.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap.min.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap.rtl.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap.rtl.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap.rtl.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/css/bootstrap.rtl.min.css.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/js/bootstrap.bundle.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/js/bootstrap.bundle.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/js/bootstrap.esm.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/js/bootstrap.esm.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/js/bootstrap.esm.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/js/bootstrap.esm.min.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/js/bootstrap.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/js/bootstrap.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/js/bootstrap.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/bootstrap-5.3.8-dist/js/bootstrap.min.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/css/form.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/css/input.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/static/css/output.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/templates/base.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/base.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/templates/contact/contact.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/contact/contact.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/templates/contact/formvalidation.php" beforeDir="false" afterPath="$PROJECT_DIR$/templates/contact/formvalidation.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/templates/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/config/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/wsgi.py" beforeDir="false" afterPath="$PROJECT_DIR$/config/wsgi.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -69,8 +114,15 @@
     <option name="myCustomStartScript" value="import sys; print('Python %s on %s' % (sys.version, sys.platform))&#10;import django; print('Django %s' % django.get_version())&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;if 'setup' in dir(django): django.setup()&#10;import django_manage_shell; django_manage_shell.run(PROJECT_ROOT)" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="53" />
+    <option name="cachedIndexableFilesCount" value="98" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -78,6 +130,68 @@
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000000264122" />
+      <entry key="MS500" value="1.0076623359686605" />
+      <entry key="S2" value="1.2958627554381428" />
+      <entry key="S5" value="1.6143786552896147" />
+      <entry key="S10" value="1.7838249937728514" />
+      <entry key="S30" value="1.9354189660985455" />
+      <entry key="S60" value="2.1728162204762906" />
+      <entry key="M2" value="4.232622085383151" />
+      <entry key="M5" value="19.262644235359595" />
+      <entry key="M10" value="42.87905083249315" />
+      <entry key="M15" value="58.486378363115655" />
+      <entry key="M30" value="81.88437571301371" />
+      <entry key="H1" value="97.92732764676343" />
+      <entry key="H2" value="107.39286404724893" />
+      <entry key="H4" value="112.54426766191742" />
+      <entry key="D1" value="117.06871775644247" />
+      <entry key="W1" value="117.86640945224462" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="9.433476052943912E-142" />
+      <entry key="S5" value="3.8893196497259174E-57" />
+      <entry key="S10" value="6.257449581573091E-29" />
+      <entry key="S30" value="4.6237512143602746E-10" />
+      <entry key="S60" value="3.1232731539249236E-5" />
+      <entry key="M2" value="0.010378841876864971" />
+      <entry key="M5" value="0.4152434879571869" />
+      <entry key="M10" value="1.52629173462231" />
+      <entry key="M15" value="2.3874771234443566" />
+      <entry key="M30" value="3.766439599725783" />
+      <entry key="H1" value="4.747634765044802" />
+      <entry key="H2" value="5.335422382066888" />
+      <entry key="H4" value="5.657480848033372" />
+      <entry key="D1" value="5.941435393272321" />
+      <entry key="W1" value="5.9915966582416385" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9265880619143405" />
+      <entry key="MS500" value="0.9923815011351192" />
+      <entry key="S2" value="1.2906256455317995" />
+      <entry key="S5" value="1.6116636564239897" />
+      <entry key="S10" value="1.7823025618352955" />
+      <entry key="S30" value="1.934852065930957" />
+      <entry key="S60" value="2.1723115811392084" />
+      <entry key="M2" value="4.241134454290239" />
+      <entry key="M5" value="19.67004714281871" />
+      <entry key="M10" value="44.39393956377075" />
+      <entry key="M15" value="60.86258922784816" />
+      <entry key="M30" value="85.64229872288897" />
+      <entry key="H1" value="102.66968607214774" />
+      <entry key="H2" value="112.72534404149927" />
+      <entry key="H4" value="118.20019404052717" />
+      <entry key="D1" value="123.00988183894928" />
+      <entry key="W1" value="123.85796704315636" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;customColor&quot;: &quot;&quot;,
@@ -87,31 +201,42 @@
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
+    <option name="sortByType" value="true" />
+    <option name="sortKey" value="BY_TYPE" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.OpenDjangoStructureViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;SHELLCHECK.PATH&quot;: &quot;C:\\Users\\kyogo\\AppData\\Roaming\\JetBrains\\PyCharm2026.1\\plugins\\Shell Script\\shellcheck.exe&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;settings.sync&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.OpenDjangoStructureViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHELLCHECK.PATH": "C:\\Users\\kyogo\\AppData\\Roaming\\JetBrains\\PyCharm2026.1\\plugins\\Shell Script\\shellcheck.exe",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "django.template.preview.state": "SHOW_EDITOR_AND_PREVIEW",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "C:/Users/kyogo/Documents/Coding/portfolio_site",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "com.intellij.pycharm.community.ide.impl.configuration.PythonContentEntriesConfigurable",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\kyogo\Documents\Coding\portfolio_site\config" />
+      <recent name="C:\Users\kyogo\Documents\Coding\portfolio_site" />
+    </key>
+  </component>
   <component name="RunManager">
     <configuration name="portfolio_site" type="Python.DjangoServer" factoryName="Django server">
       <module name="portfolio_site" />
@@ -143,7 +268,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-245168a56dbd-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.25134.203" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-PY-261.26222.68" />
+        <option value="bundled-python-sdk-50341a9f1f9c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.26222.68" />
       </set>
     </attachedChunks>
   </component>
@@ -161,6 +287,8 @@
       <workItem from="1782884425677" duration="47000" />
       <workItem from="1782893252015" duration="24000" />
       <workItem from="1783082847966" duration="22000" />
+      <workItem from="1783415051354" duration="1137000" />
+      <workItem from="1783562432678" duration="2091000" />
     </task>
     <servers />
   </component>
